@@ -56,8 +56,8 @@ export const personalInfo = {
     url: 'https://www.linkedin.com/in/laxminarayan999',
   },
   instagram: {
-    username: 'laxminarayan999',
-    url: 'https://www.instagram.com/laxminarayan999',
+    username: 'laxminarayan_999',
+    url: 'https://www.instagram.com/laxminarayan_999',
   },
   profileImage: assetPath('images/lns.jpeg'),
   location: 'Bhilai, Chhattisgarh, India',

@@ -24,7 +24,9 @@ test('social links are centralized and externally valid', () => {
   assert.equal(socialLinks.length, 3);
   for (const link of socialLinks) {
     assert.match(link.url, /^https:\/\//);
-    assert.ok(link.url.includes('laxminarayan999'));
+    assert.ok(
+      link.url.includes(link.id === 'instagram' ? 'laxminarayan_999' : 'laxminarayan999'),
+    );
   }
   assert.equal(personalInfo.github.url, socialLinks.find((s) => s.id === 'github').url);
   assert.equal(personalInfo.linkedin.url, socialLinks.find((s) => s.id === 'linkedin').url);
