@@ -1,0 +1,50 @@
+/* Mobile-first responsive adjustments */
+@media (max-width: 1024px) {
+  .section-pad {
+    padding-block: 4rem;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
+  .glass-card {
+    border-radius: 16px;
+  }
+
+  .btn-lns {
+    min-height: 44px;
+    padding-inline: 1.1rem;
+    font-size: 0.88rem;
+  }
+
+  body.custom-cursor-active,
+  body.custom-cursor-active a,
+  body.custom-cursor-active button {
+    cursor: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .container-lns {
+    padding-inline: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+  }
+
+  .glass-nav {
+    border-radius: 14px;
+  }
+}
+
+/* Always guard against horizontal overflow */
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}

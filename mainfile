@@ -1,0 +1,28 @@
+#!/usr/bin/env sh
+# LNS Developer Portfolio — launcher / quick reference
+# -----------------------------------------------------
+# The real React application entry point is src/mainfile.jsx
+# (referenced by index.html). This root `mainfile` is intentionally
+# not a second Vite entry, so `npm run dev` has a single clean entry.
+#
+# Usage from this directory:
+#   sh mainfile        # show quick commands
+#   sh mainfile dev    # start Vite dev server (same as npm run dev)
+#   sh mainfile build  # build for GitHub Pages (same as npm run build)
+
+case "${1:-help}" in
+  dev)
+    npm run dev
+    ;;
+  build)
+    npm run build
+    ;;
+  preview)
+    npm run preview
+    ;;
+  *)
+    echo "LNS — Futuristic Developer & Data Science Portfolio"
+    echo "React entry: src/mainfile.jsx"
+    echo "Commands: sh mainfile dev | build | preview"
+    ;;
+esac

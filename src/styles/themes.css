@@ -1,0 +1,57 @@
+/* ============================================================
+   THEME TOKENS — Dark (default) and Light
+   ============================================================ */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-primary: #080810;
+  --bg-secondary: #10101b;
+  --bg-card: #151522;
+  --bg-elevated: rgba(21, 21, 34, 0.72);
+  --bg-glass: rgba(21, 21, 34, 0.55);
+  --bg-glass-strong: rgba(16, 16, 27, 0.82);
+  --bg-glass-hover: rgba(139, 92, 246, 0.12);
+  --border-glass: rgba(255, 255, 255, 0.1);
+  --border-purple: rgba(168, 85, 247, 0.38);
+  --text-primary: #f8fafc;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --purple-primary: #8b5cf6;
+  --purple-neon: #a855f7;
+  --purple-accent: #c084fc;
+  --purple-soft: rgba(139, 92, 246, 0.16);
+  --shadow-purple: 0 0 35px rgba(139, 92, 246, 0.22);
+  --shadow-card: 0 18px 50px rgba(0, 0, 0, 0.35);
+  --grid-line: rgba(168, 85, 247, 0.07);
+  --terminal-bg: rgba(6, 6, 12, 0.92);
+  --scrollbar-track: #10101b;
+  --scrollbar-thumb: #8b5cf6;
+  --nav-bg: rgba(8, 8, 16, 0.65);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-primary: #f6f5fb;
+  --bg-secondary: #eeecf7;
+  --bg-card: #ffffff;
+  --bg-elevated: rgba(255, 255, 255, 0.78);
+  --bg-glass: rgba(255, 255, 255, 0.62);
+  --bg-glass-strong: rgba(255, 255, 255, 0.86);
+  --bg-glass-hover: rgba(139, 92, 246, 0.08);
+  --border-glass: rgba(24, 24, 40, 0.12);
+  --border-purple: rgba(139, 92, 246, 0.42);
+  --text-primary: #171525;
+  --text-secondary: #514d68;
+  --text-muted: #777289;
+  --purple-primary: #7c3aed;
+  --purple-neon: #9333ea;
+  --purple-accent: #7e22ce;
+  --purple-soft: rgba(124, 58, 237, 0.1);
+  --shadow-purple: 0 0 30px rgba(124, 58, 237, 0.16);
+  --shadow-card: 0 18px 45px rgba(39, 27, 78, 0.1);
+  --grid-line: rgba(124, 58, 237, 0.07);
+  --terminal-bg: rgba(15, 13, 28, 0.94);
+  --scrollbar-track: #eeecf7;
+  --scrollbar-thumb: #8b5cf6;
+  --nav-bg: rgba(246, 245, 251, 0.74);
+}
