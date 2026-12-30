@@ -199,13 +199,10 @@ export default function Home({ onSound }) {
               <div className="relative mx-auto mt-6 w-48 overflow-hidden rounded-2xl border border-[var(--border-purple)] bg-[var(--bg-secondary)] shadow-[0_0_35px_rgba(139,92,246,0.25)] sm:w-56">
                 <img
                   src={personalInfo.profileImage}
-                  alt="Profile photo placeholder — add your own photograph"
-                  className="w-full object-cover"
+                  alt="Laxmi Narayan Sahu"
+                  className="h-full w-full object-cover"
                   loading="eager"
                 />
-                <span className="absolute bottom-2 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-[#C084FC]/40 bg-black/65 px-2.5 py-0.5 font-mono-lns text-[9px] text-[#C084FC] backdrop-blur-md">
-                  ADD YOUR PHOTO
-                </span>
               </div>
 
               <div className="mt-6 text-center">

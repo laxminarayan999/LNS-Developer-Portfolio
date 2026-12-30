@@ -75,17 +75,13 @@ export default function About({ onSound }) {
             <div className="overflow-hidden rounded-2xl border border-[var(--border-purple)] bg-[var(--bg-secondary)]">
               <img
                 src={personalInfo.profileImage}
-                alt="Optional profile photograph placeholder"
+                alt="Laxmi Narayan Sahu"
                 className="w-full object-cover"
                 loading="lazy"
               />
             </div>
             <p className="mt-4 font-mono-lns text-[11px] tracking-wider text-[var(--purple-accent)]">
-              // OPTIONAL PHOTO PLACEHOLDER
-            </p>
-            <p className="mt-2 text-xs leading-relaxed text-[var(--text-secondary)]">
-              Replace <code>src/data/personalInfo.js → profileImage</code> with your own photograph
-              in <code>public/images/</code>. No stock photo is used as an identity.
+              // LAXMI NARAYAN SAHU
             </p>
 
             <hr className="glass-divider my-6" />

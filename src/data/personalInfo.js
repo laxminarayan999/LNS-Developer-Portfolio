@@ -59,7 +59,7 @@ export const personalInfo = {
     username: 'laxminarayan999',
     url: 'https://www.instagram.com/laxminarayan999',
   },
-  profileImage: assetPath('images/profile-placeholder.svg'),
+  profileImage: assetPath('images/lns.jpeg'),
   location: 'Bhilai, Chhattisgarh, India',
 };
 
