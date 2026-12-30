@@ -62,15 +62,32 @@ export default function Contact({ onSound }) {
     setStatus('sending');
     setFeedback('');
     try {
-      await sendContactEmail(form);
-      setStatus('success');
-      setFeedback(
-        `Thank you, ${form.name.trim()}! Your message has been sent to ${personalInfo.email}.`
-      );
-      setForm(EMPTY);
+      if (isEmailConfigured) {
+        await sendContactEmail(form);
+        setStatus('success');
+        setFeedback(
+          `Thank you, ${form.name.trim()}! Your message has been sent to ${personalInfo.email}.`
+        );
+        setForm(EMPTY);
+      } else {
+        // Fallback: open mailto so the message still reaches you
+        const mailto = `mailto:${personalInfo.email}?subject=${encodeURIComponent(
+          `Contact: ${form.subject.trim()}`
+        )}&body=${encodeURIComponent(
+          `From: ${form.name.trim()} <${form.email.trim()}>\n\n${form.message.trim()}`
+        )}`;
+        window.open(mailto, '_blank');
+        setStatus('success');
+        setFeedback(
+          `Thank you, ${form.name.trim()}! I've opened your email client.`
+        );
+        setForm(EMPTY);
+      }
     } catch (error) {
       setStatus('error');
-      setFeedback(error.message || 'Something went wrong. Please try again or email directly.');
+      setFeedback(
+        error.message || 'Something went wrong. Please try again or email directly.'
+      );
     }
   };
 
